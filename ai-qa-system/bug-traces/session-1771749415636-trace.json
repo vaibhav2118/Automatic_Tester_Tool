@@ -1,0 +1,215 @@
+{
+  "session_id": "1771749415636",
+  "timestamp": "2026-02-22T08:36:55.636Z",
+  "flow_hash": "0e4e137419c251bdc561b38f713d7e98c73cfaaa4bc0425de70b650a3f27cf46",
+  "flow_depth": 3,
+  "issues_detected": 452,
+  "timeline": [
+    {
+      "timestamp": 1771744977167,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='info@yogelectroprocess.com']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-1.png"
+    },
+    {
+      "timestamp": 1771745013777,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='HOME']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-2.png"
+    },
+    {
+      "timestamp": 1771745094538,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='info@yogelectroprocess.com']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-3.png"
+    },
+    {
+      "timestamp": 1771745141768,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='HOME']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-4.png"
+    },
+    {
+      "timestamp": 1771745197697,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='ABOUT US']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-5.png"
+    },
+    {
+      "timestamp": 1771745241479,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='PRODUCTS']",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-6.png",
+      "domSnapshotPath": "snapshots/step-6.html"
+    },
+    {
+      "timestamp": 1771745244985,
+      "url": "https://yogelectroprocess.com/products/",
+      "actionType": "click",
+      "selector": "BUTTON[text='Search']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-7.png"
+    },
+    {
+      "timestamp": 1771745282095,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "A[text='About']",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-8.png",
+      "domSnapshotPath": "snapshots/step-8.html"
+    },
+    {
+      "timestamp": 1771745285262,
+      "url": "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+      "actionType": "click",
+      "selector": "A[text='info@yogelectroprocess.com']",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-9.png"
+    },
+    {
+      "timestamp": 1771746579017,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-10.png"
+    },
+    {
+      "timestamp": 1771747029732,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-11.png"
+    },
+    {
+      "timestamp": 1771747065415,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"HOME\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-12.png"
+    },
+    {
+      "timestamp": 1771747093111,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"ABOUT US\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-13.png",
+      "domSnapshotPath": "snapshots/step-13.html"
+    },
+    {
+      "timestamp": 1771747095932,
+      "url": "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-14.png"
+    },
+    {
+      "timestamp": 1771747170897,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"PRODUCTS\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-15.png",
+      "domSnapshotPath": "snapshots/step-15.html"
+    },
+    {
+      "timestamp": 1771747173567,
+      "url": "https://yogelectroprocess.com/products/",
+      "actionType": "click",
+      "selector": "button:has-text(\"Search\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-16.png"
+    },
+    {
+      "timestamp": 1771749243650,
+      "url": "https://example.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"Learn more\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-17.png",
+      "domSnapshotPath": "snapshots/step-17.html"
+    },
+    {
+      "timestamp": 1771749247190,
+      "url": "https://www.iana.org/help/example-domains",
+      "actionType": "click",
+      "selector": "a:has-text(\"Domains\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-18.png",
+      "domSnapshotPath": "snapshots/step-18.html"
+    },
+    {
+      "timestamp": 1771749250591,
+      "url": "https://www.iana.org/domains",
+      "actionType": "click",
+      "selector": "a:has-text(\"Domains\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-19.png"
+    },
+    {
+      "timestamp": 1771749408033,
+      "url": "https://example.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"Learn more\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-20.png",
+      "domSnapshotPath": "snapshots/step-20.html"
+    },
+    {
+      "timestamp": 1771749412436,
+      "url": "https://www.iana.org/help/example-domains",
+      "actionType": "click",
+      "selector": "a:has-text(\"Domains\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-21.png",
+      "domSnapshotPath": "snapshots/step-21.html"
+    },
+    {
+      "timestamp": 1771749415608,
+      "url": "https://www.iana.org/domains",
+      "actionType": "click",
+      "selector": "a:has-text(\"Domains\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-22.png"
+    }
+  ]
+}

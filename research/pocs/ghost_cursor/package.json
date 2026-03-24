@@ -1,0 +1,19 @@
+{
+  "name": "ghost_cursor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ghost_cursor_poc.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@medv/finder": "^4.0.2",
+    "@nastyox/rando.js": "^2.0.6",
+    "bezier-js": "^6.1.4",
+    "playwright": "^1.58.2",
+    "playwright-core": "^1.58.2"
+  }
+}

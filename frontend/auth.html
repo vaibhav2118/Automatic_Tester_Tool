@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestGenie | Authentication</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <div class="brand">TestGenie</div>
+            <h2 id="auth-title">Welcome Back</h2>
+        </div>
+
+        <div id="message-container" class="message"></div>
+
+        <!-- Login Section -->
+        <div id="login-section" class="auth-section active">
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="login-email" placeholder="name@company.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="login-password" placeholder="••••••••" required>
+                        <span class="toggle-password" onclick="UI.togglePasswordVisibility('login-password', this)">🙈</span>
+                    </div>
+                </div>
+                <div class="form-extras">
+                    <label class="remember-me">
+                        <input type="checkbox" id="remember-me"> Remember me
+                    </label>
+                    <a href="#" class="forgot-link" onclick="UI.showSection('forgot-section'); document.getElementById('auth-title').textContent = 'Reset Password'">Forgot Password?</a>
+                </div>
+                <button type="submit" class="auth-button">Login</button>
+            </form>
+
+            <div class="divider">or continue with</div>
+
+            <div class="social-buttons">
+                <button class="social-button" onclick="Auth.loginWithGoogle()">
+                    <span>Google</span>
+                </button>
+                <button class="social-button" onclick="Auth.loginWithFacebook()">
+                    <span>Facebook</span>
+                </button>
+            </div>
+
+            <div class="auth-footer">
+                Don't have an account? <span onclick="UI.showSection('signup-section'); document.getElementById('auth-title').textContent = 'Create Account'">Sign Up</span>
+            </div>
+        </div>
+
+        <!-- Signup Section -->
+        <div id="signup-section" class="auth-section">
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="signup-name" placeholder="John Doe" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="signup-email" placeholder="name@company.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-mobile">Mobile Number (Optional)</label>
+                    <div class="input-wrapper">
+                        <input type="tel" id="signup-mobile" placeholder="+1 (555) 000-0000">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="signup-password" placeholder="••••••••" required oninput="UI.updatePasswordStrength(this.value)">
+                        <span class="toggle-password" onclick="UI.togglePasswordVisibility('signup-password', this)">🙈</span>
+                    </div>
+                    <div class="strength-meter">
+                        <div class="strength-bar"></div>
+                    </div>
+                    <span class="strength-text"></span>
+                </div>
+                <div class="form-group">
+                    <label for="signup-confirm">Confirm Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="signup-confirm" placeholder="••••••••" required>
+                    </div>
+                </div>
+                <button type="submit" class="auth-button">Create Account</button>
+            </form>
+            <div class="auth-footer">
+                Already have an account? <span onclick="UI.showSection('login-section'); document.getElementById('auth-title').textContent = 'Welcome Back'">Login</span>
+            </div>
+        </div>
+
+        <!-- Forgot Password Section -->
+        <div id="forgot-section" class="auth-section">
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem; text-align: center;">
+                Enter your registered email and we'll send you a link to reset your password.
+            </p>
+            <form id="forgot-form">
+                <div class="form-group">
+                    <label for="reset-email">Email Address</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="reset-email" placeholder="name@company.com" required>
+                    </div>
+                </div>
+                <button type="submit" class="auth-button">Send Reset Link</button>
+            </form>
+            <div class="auth-footer">
+                Back to <span onclick="UI.showSection('login-section'); document.getElementById('auth-title').textContent = 'Welcome Back'">Login</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Confirmation Modal -->
+    <div id="logout-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>Are you sure you want to logout?</h3>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">You will need to login again to access your dashboard.</p>
+            <div class="modal-buttons">
+                <button class="btn-cancel" onclick="UI.hideLogoutConfirmation()">Cancel</button>
+                <button class="btn-confirm" onclick="Auth.logout()">Yes, Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/ui.js"></script>
+    <script type="module">
+        import { Auth } from './js/auth.js';
+        
+        // Handle Login Form
+        document.getElementById('login-form')?.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('login-email').value;
+            const password = document.getElementById('login-password').value;
+            const rememberMe = document.getElementById('remember-me').checked;
+            try {
+                await Auth.login(email, password, rememberMe);
+            } catch (err) {}
+        });
+
+        // Handle Signup Form
+        document.getElementById('signup-form')?.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('signup-name').value;
+            const email = document.getElementById('signup-email').value;
+            const password = document.getElementById('signup-password').value;
+            const confirm = document.getElementById('signup-confirm').value;
+
+            if (password !== confirm) {
+                UI.showMessage("Passwords do not match", "error");
+                return;
+            }
+            try {
+                await Auth.signUp(email, password, name);
+            } catch (err) {}
+        });
+
+        // Handle Forgot Form
+        document.getElementById('forgot-form')?.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('reset-email').value;
+            try {
+                await Auth.resetPassword(email);
+            } catch (err) {}
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "session_id": "1771752275157",
+  "timestamp": "2026-02-22T09:24:35.158Z",
+  "flow_hash": "6c28cce8d01e4126e9e5b3112041671da952f53d79882f754c763e141fcb901a",
+  "flow_depth": 2,
+  "issues_detected": 57,
+  "timeline": [
+    {
+      "timestamp": 1771752203094,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-1.png"
+    },
+    {
+      "timestamp": 1771752221987,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"HOME\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-2.png"
+    },
+    {
+      "timestamp": 1771752241197,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"ABOUT US\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-3.png",
+      "domSnapshotPath": "snapshots/step-3.html"
+    },
+    {
+      "timestamp": 1771752243920,
+      "url": "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-4.png"
+    }
+  ]
+}

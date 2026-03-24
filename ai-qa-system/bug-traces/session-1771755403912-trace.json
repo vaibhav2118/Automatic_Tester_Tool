@@ -1,0 +1,65 @@
+{
+  "session_id": "1771755403912",
+  "timestamp": "2026-02-22T10:16:43.913Z",
+  "flow_hash": "ea53b3aacfea086064963f301e76690eeef93d1cfcc93bf22965d3cff76a3e5c",
+  "flow_depth": 2,
+  "issues_detected": 34,
+  "timeline": [
+    {
+      "timestamp": 1771755321720,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-1.png"
+    },
+    {
+      "timestamp": 1771755338750,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"HOME\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-2.png"
+    },
+    {
+      "timestamp": 1771755379111,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"ABOUT US\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-3.png",
+      "domSnapshotPath": "snapshots/step-3.html"
+    },
+    {
+      "timestamp": 1771755382041,
+      "url": "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-4.png"
+    },
+    {
+      "timestamp": 1771755394662,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"PRODUCTS\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-5.png",
+      "domSnapshotPath": "snapshots/step-5.html"
+    },
+    {
+      "timestamp": 1771755397403,
+      "url": "https://yogelectroprocess.com/products/",
+      "actionType": "click",
+      "selector": "button:has-text(\"Search\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-6.png"
+    }
+  ]
+}

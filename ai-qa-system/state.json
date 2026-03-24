@@ -1,0 +1,485 @@
+{
+  "visitedUrls": [
+    "https://yogelectroprocess.com/#",
+    "https://yogelectroprocess.com/",
+    "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+    "https://yogelectroprocess.com/products/"
+  ],
+  "urlVisitCount": [],
+  "issues": [
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Yog-Electro-Process-Logo.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.829Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/themes/dustra/assets/img/shape/1.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2023/11/anil-kothe-jpg.webp",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/12/text-1640449619145-300x101.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Temperature-Sensors.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Instruments.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Industrial-Heaters.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Accesseries.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/themes/dustra/assets/img/shape/1.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Tata-Motors-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/apollo-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Bajaj-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Godrej-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Eicher-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/NTPC-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Mahindra-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Minda-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Force-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Honeywell-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Reliance-Power-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Hindustan-Antibiotics-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2025/07/1001673178-800x562.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2024/11/Safety-of-chemical-processing-800x600.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2023/12/Screenshot-2023-12-03-123749-800x600.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/themes/dustra/assets/img/shape/footer-shape.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://scontent.fpnq13-1.fna.fbcdn.net/v/t39.30808-1/438263233_987453526720830_3463277435250966408_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XBcy9S-BBUkQ7kNvgFmO18_&_nc_zt=24&_nc_ht=scontent.fpnq13-1.fna&_nc_gid=AP4nMtCHTifXrEolPFQ1AGS&oh=00_AYDdP-E_YRweRSiiVuA1-LX4EoksXtmWPP4QNohVoH0rHw&oe=676BB42F",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:38.831Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Industrial-Heaters.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:48.854Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Accesseries.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:48.854Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://scontent.fpnq13-1.fna.fbcdn.net/v/t39.30808-1/438263233_987453526720830_3463277435250966408_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XBcy9S-BBUkQ7kNvgFmO18_&_nc_zt=24&_nc_ht=scontent.fpnq13-1.fna&_nc_gid=AP4nMtCHTifXrEolPFQ1AGS&oh=00_AYDdP-E_YRweRSiiVuA1-LX4EoksXtmWPP4QNohVoH0rHw&oe=676BB42F",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:21:48.854Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Industrial-Heaters.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Accesseries.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Bajaj-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/NTPC-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Minda-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Force-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Reliance-Power-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Hindustan-Antibiotics-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2025/07/1001673178-800x562.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2023/12/Screenshot-2023-12-03-123749-800x600.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://scontent.fpnq13-1.fna.fbcdn.net/v/t39.30808-1/438263233_987453526720830_3463277435250966408_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XBcy9S-BBUkQ7kNvgFmO18_&_nc_zt=24&_nc_ht=scontent.fpnq13-1.fna&_nc_gid=AP4nMtCHTifXrEolPFQ1AGS&oh=00_AYDdP-E_YRweRSiiVuA1-LX4EoksXtmWPP4QNohVoH0rHw&oe=676BB42F",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:06.953Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Industrial-Heaters.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:30.594Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Accesseries.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:30.594Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2022/01/Tata-Motors-WL.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:30.594Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://scontent.fpnq13-1.fna.fbcdn.net/v/t39.30808-1/438263233_987453526720830_3463277435250966408_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XBcy9S-BBUkQ7kNvgFmO18_&_nc_zt=24&_nc_ht=scontent.fpnq13-1.fna&_nc_gid=AP4nMtCHTifXrEolPFQ1AGS&oh=00_AYDdP-E_YRweRSiiVuA1-LX4EoksXtmWPP4QNohVoH0rHw&oe=676BB42F",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:30.594Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Industrial-Heaters.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:50.135Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://yogelectroprocess.com/wp-content/uploads/2021/10/Accesseries.png",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:50.136Z"
+    },
+    {
+      "type": "media",
+      "severity": "Medium",
+      "module": "Media",
+      "url": "https://scontent.fpnq13-1.fna.fbcdn.net/v/t39.30808-1/438263233_987453526720830_3463277435250966408_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XBcy9S-BBUkQ7kNvgFmO18_&_nc_zt=24&_nc_ht=scontent.fpnq13-1.fna&_nc_gid=AP4nMtCHTifXrEolPFQ1AGS&oh=00_AYDdP-E_YRweRSiiVuA1-LX4EoksXtmWPP4QNohVoH0rHw&oe=676BB42F",
+      "message": "Broken image detected (0px dimensions or failed load)",
+      "timestamp": "2026-02-22T10:22:50.136Z"
+    }
+  ],
+  "actionsTaken": [
+    "Flow Depth 1: nav_link on info@yogelectroprocess.com",
+    "Crawl: https://yogelectroprocess.com/#",
+    "Flow Depth 1: nav_link on HOME",
+    "Crawl: https://yogelectroprocess.com/",
+    "Crawl: https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+    "Flow Depth 1: nav_link on ABOUT US",
+    "Flow Depth 2: nav_link on info@yogelectroprocess.com",
+    "Crawl: https://yogelectroprocess.com/products/",
+    "Flow Depth 1: nav_link on PRODUCTS",
+    "Flow Depth 1: nav_link on BLOG",
+    "Flow Depth 2: primary_action on Search"
+  ],
+  "interactionHistory": [],
+  "interactionTimeline": [
+    {
+      "timestamp": 1771755702003,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-1.png"
+    },
+    {
+      "timestamp": 1771755716400,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"HOME\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-2.png"
+    },
+    {
+      "timestamp": 1771755740618,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"ABOUT US\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-3.png",
+      "domSnapshotPath": "snapshots/step-3.html"
+    },
+    {
+      "timestamp": 1771755743413,
+      "url": "https://yogelectroprocess.com/about-us-best-manufacturer-in-india/",
+      "actionType": "click",
+      "selector": "a:has-text(\"info@yogelectroprocess.com\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-4.png"
+    },
+    {
+      "timestamp": 1771755757550,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"PRODUCTS\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-5.png"
+    },
+    {
+      "timestamp": 1771755769198,
+      "url": "https://yogelectroprocess.com/",
+      "actionType": "click",
+      "selector": "a:has-text(\"BLOG\")",
+      "value": "",
+      "navigationOccurred": true,
+      "screenshotPath": "screenshots/step-6.png",
+      "domSnapshotPath": "snapshots/step-6.html"
+    },
+    {
+      "timestamp": 1771755772342,
+      "url": "https://yogelectroprocess.com/blog/",
+      "actionType": "click",
+      "selector": "button:has-text(\"Search\")",
+      "value": "",
+      "navigationOccurred": false,
+      "screenshotPath": "screenshots/step-7.png"
+    }
+  ],
+  "flowHash": "d51420f819439cf54c0826d12b4f251bb9d736b73fea47a8549321c8dc6e4429",
+  "coverageScore": 13.8,
+  "confidenceScore": 19.66,
+  "strategy": "balanced",
+  "metrics": {
+    "avgLoadTime": 0,
+    "totalConsoleErrors": 0,
+    "totalNetworkFailures": 0,
+    "totalInteractions": 7,
+    "totalFormsFound": 4,
+    "formsTested": 0,
+    "maxFlowDepth": 2,
+    "uxQualityScore": 100,
+    "stabilityIndex": 100,
+    "agentFailures": 0,
+    "navigationRetries": 0
+  }
+}

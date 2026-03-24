@@ -1,0 +1,25 @@
+seleniumbase_poc.py::SeleniumBasePOC::test_basic_automation
+--------------------------------------------------------------------
+Last Page: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3DSeleniumBase%2BAutomation%26sca_esv%3Dda81959cc233b65d%26source%3Dhp%26ei%3D23qaab3bHsmwhbIPzoWy0QU%26iflsig%3DAFdpzrgAAAAAaZqI63nE9O5AautDO5rP7BZVXppVT5td%26ved%3D0ahUKEwj9tJ_pluySAxVJWEEAHc6CLFoQ4dUDCCI%26oq%3DSeleniumBase%2BAutomation%26gs_lp%3DEgdnd3Mtd2l6IhdTZWxlbml1bUJhc2UgQXV0b21hdGlvbjIGEAAYFhgeMgYQABgWGB4yCBAAGKIEGIkFMggQABiiBBiJBTIIEAAYgAQYogQyCBAAGIAEGKIEMgUQABjvBUjXAlAAWB5wAHgAkAECmAHiAaABmQaqAQUwLjMuMbgBDMgBAPgBAZgCAqACnAOYAwCSBwUwLjEuMaAHrhKyBwUwLjEuMbgHnAPCBwUwLjEuMcgHBYAIAA%26sclient%3Dgws-wiz%26sei%3D3XqaabiZIJXzwPAPkZ7owAk&q=EhAkCUCQICz4HuCLc7Xyd7IyGN_16cwGIjD9spW8rIkgRF59ghCmb9l37xFPCh-laJgGP9LUyn6x4xZ4w6UpXoKPvotCn6CikTEyAVJaAUM
+ Duration: 13.34s
+  Browser: Chrome 145.0.7632.109 / headless
+   Driver: chromedriver 145.0.7632.77
+Timestamp: 1771731685  (Unix Timestamp)
+     Date: Sunday, 22 February 2026
+     Time: 9:11:25 AM  (India Standard Time, UTC+05:30)
+--------------------------------------------------------------------
+Traceback:
+  File "C:\Users\vaibh\OneDrive\Desktop\TestGenie\research\pocs\seleniumbase\seleniumbase_poc.py", line 19, in test_basic_automation
+    self.highlight("h3") # Highlight search results
+    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vaibh\AppData\Roaming\Python\Python312\site-packages\seleniumbase\fixtures\base_case.py", line 6367, in highlight
+    self.wait_for_element_visible(selector, by=by, timeout=timeout)
+  File "C:\Users\vaibh\AppData\Roaming\Python\Python312\site-packages\seleniumbase\fixtures\base_case.py", line 9390, in wait_for_element_visible
+    return page_actions.wait_for_element_visible(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vaibh\AppData\Roaming\Python\Python312\site-packages\seleniumbase\fixtures\page_actions.py", line 517, in wait_for_element_visible
+    timeout_exception(NoSuchElementException, message)
+  File "C:\Users\vaibh\AppData\Roaming\Python\Python312\site-packages\seleniumbase\fixtures\page_actions.py", line 270, in timeout_exception
+    raise exc(msg)
+Exception: Message: 
+ Element {h3} was not present after 7 seconds!
